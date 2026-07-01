@@ -1,0 +1,18 @@
+{
+    "python.defaultInterpreterPath": "E:\\ANSA23.1.1\\shared_v23.1.1\\win64\\python.exe",
+    "python.terminal.activateEnvironment": true,
+    "python.terminal.activateEnvInCurrentTerminal": true,
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": true,
+    "python.formatting.provider": "autopep8",
+    "editor.formatOnSave": true,
+    "files.encoding": "utf8",
+    "terminal.integrated.env.windows": {
+        "PYTHONHOME": "E:\\ANSA23.1.1\\shared_v23.1.1\\python\\win64",
+        "PYTHONPATH": "E:\\ANSA23.1.1\\shared_v23.1.1\\python\\win64\\Lib"
+    },
+    "[python]": {
+        "editor.tabSize": 4,
+        "editor.insertSpaces": true
+    }
+}

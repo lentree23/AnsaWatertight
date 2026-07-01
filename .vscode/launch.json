@@ -1,0 +1,60 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: Standalone (无ANSA API)",
+            "type": "python",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "python": "${workspaceFolder}/../shared_v23.1.1/win64/python.exe",
+            "env": {
+                "PYTHONHOME": "${workspaceFolder}/../shared_v23.1.1/python/win64",
+                "PYTHONPATH": "${workspaceFolder}/../shared_v23.1.1/python/win64/Lib"
+            }
+        },
+        {
+            "name": "ANSA: 执行当前脚本",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "E:\\ANSA23.1.1\\shared_v23.1.1\\win64\\ansa_win64.exe",
+            "args": [
+                "-b",
+                "-execpy",
+                "load_script: '${file}'"
+            ],
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "environment": [
+                {
+                    "name": "PYTHONHOME",
+                    "value": "E:\\ANSA23.1.1\\shared_v23.1.1\\python\\win64"
+                },
+                {
+                    "name": "PYTHONPATH",
+                    "value": "E:\\ANSA23.1.1\\shared_v23.1.1\\python\\win64\\Lib"
+                },
+                {
+                    "name": "ANSA_HOME",
+                    "value": "E:\\ANSA23.1.1\\ansa_v23.1.1\\config"
+                },
+                {
+                    "name": "ANSA_DOCS",
+                    "value": "E:\\ANSA23.1.1\\ansa_v23.1.1\\docs"
+                },
+                {
+                    "name": "ANSA_CARDS_HELP",
+                    "value": "E:\\ANSA23.1.1\\ansa_v23.1.1\\config\\ANSA_CARDS_HELP"
+                },
+                {
+                    "name": "ANSA_HELP",
+                    "value": "E:\\ANSA23.1.1\\ansa_v23.1.1\\config\\helpfiles"
+                },
+                {
+                    "name": "HDF5_DISABLE_VERSION_CHECK",
+                    "value": "2"
+                }
+            ]
+        }
+    ]
+}

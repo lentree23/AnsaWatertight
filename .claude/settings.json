@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"E:/ANSA23.1.1/shared_v23.1.1/win64/ansa_win64.exe\" -?)",
+      "Bash(\"E:/ANSA23.1.1/shared_v23.1.1/win64/ansa_win64.exe\" -b -execpy \"load_script: 'e:/BZGC_1_CRM-WB-Unstructured_Mesh_ADF-Pre-Solver-Post/recode/test_ansa.py'\")",
+      "Bash(PYTHONHOME=E:/ANSA23.1.1/shared_v23.1.1/python/win64 PYTHONPATH=E:/ANSA23.1.1/shared_v23.1.1/python/win64/Lib ANSA_HOME=E:/ANSA23.1.1/ansa_v23.1.1/config ANSA_DOCS=E:/ANSA23.1.1/ansa_v23.1.1/docs ANSA_CARDS_HELP=E:/ANSA23.1.1/ansa_v23.1.1/config/ANSA_CARDS_HELP ANSA_HELP=E:/ANSA23.1.1/ansa_v23.1.1/config/helpfiles E:/ANSA23.1.1/shared_v23.1.1/win64/ansa_win64.exe -b -execpy 'load_script: '\\\\''e:/BZGC_1_CRM-WB-Unstructured_Mesh_ADF-Pre-Solver-Post/recode/test_ansa.py'\\\\''')",
+      "Bash(\"e:/BZGC_1_CRM-WB-Unstructured_Mesh_ADF-Pre-Solver-Post/recode/run_ansa.bat\" -b -execpy \"load_script: 'e:/BZGC_1_CRM-WB-Unstructured_Mesh_ADF-Pre-Solver-Post/recode/detcet.py'\")",
+      "Bash(cmd.exe /c call run_ansa.bat -b -execpy \"load_script: 'test_ansa.py'\")",
+      "Bash(cmd.exe //c \"run_ansa.bat -b -execpy \\\\\"load_script: 'test_ansa.py'\\\\\"\")",
+      "Bash(cmd.exe /c \"E:\\\\BZGC_1_CRM-WB-Unstructured_Mesh_ADF-Pre-Solver-Post\\\\recode\\\\run_ansa.bat -b -execpy \"\"load_script: 'E:\\\\BZGC_1_CRM-WB-Unstructured_Mesh_ADF-Pre-Solver-Post\\\\recode\\\\test_ansa.py'\"\"\")",
+      "Bash(cmd.exe /c \"E:\\\\BZGC_1_CRM-WB-Unstructured_Mesh_ADF-Pre-Solver-Post\\\\recode\\\\run_ansa.bat -b -execpy load_script: 'E:\\\\BZGC_1_CRM-WB-Unstructured_Mesh_ADF-Pre-Solver-Post\\\\recode\\\\test_ansa.py'\")",
+      "Bash(cmd.exe /c \"echo test & E:\\\\BZGC_1_CRM-WB-Unstructured_Mesh_ADF-Pre-Solver-Post\\\\recode\\\\run_ansa.bat -b -execpy \"\"load_script: 'E:\\\\BZGC_1_CRM-WB-Unstructured_Mesh_ADF-Pre-Solver-Post\\\\recode\\\\test_ansa.py'\"\"\")",
+      "Bash(cmd.exe /c \"\"E:\\\\ANSA23.1.1\\\\shared_v23.1.1\\\\win64\\\\ansa_win64.exe\" -b -execpy \"load_script: 'E:\\\\BZGC_1_CRM-WB-Unstructured_Mesh_ADF-Pre-Solver-Post\\\\recode\\\\test_ansa.py'\"\")",
+      "Bash(cmd.exe /c \"set PYTHONHOME=E:\\\\ANSA23.1.1\\\\shared_v23.1.1\\\\python\\\\win64 & set ANSA_HOME=E:\\\\ANSA23.1.1\\\\ansa_v23.1.1\\\\config & \"\"E:\\\\ANSA23.1.1\\\\shared_v23.1.1\\\\win64\\\\ansa_win64.exe\"\" -b -execpy \"\"load_script: 'E:\\\\BZGC_1_CRM-WB-Unstructured_Mesh_ADF-Pre-Solver-Post\\\\recode\\\\test_ansa.py'\"\"\")",
+      "Bash(cmd.exe /d /c \"E:\\\\BZGC_1_CRM-WB-Unstructured_Mesh_ADF-Pre-Solver-Post\\\\recode\\\\run_ansa.bat\" -b -execpy \"load_script: 'E:\\\\BZGC_1_CRM-WB-Unstructured_Mesh_ADF-Pre-Solver-Post\\\\recode\\\\test_ansa.py'\")",
+      "Bash(cmd.exe /d /c \"E:\\\\BZGC_1_CRM-WB-Unstructured_Mesh_ADF-Pre-Solver-Post\\\\recode\\\\run_ansa.bat -b -execpy \"\"load_script: 'E:\\\\BZGC_1_CRM-WB-Unstructured_Mesh_ADF-Pre-Solver-Post\\\\recode\\\\test_ansa.py'\"\" \")",
+      "Bash(cmd.exe /d /c \"E:\\\\ANSA23.1.1\\\\shared_v23.1.1\\\\win64\\\\ansa_win64.exe --help\")"
+    ]
+  }
+}
